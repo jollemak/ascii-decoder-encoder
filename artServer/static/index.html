@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>ASCII Art Decoder</title>
+</head>
+
+
+<body>
+    <h1>Art Decoder/Encoder</h1>
+
+
+    <form action="/decoder" method="post" enctype="multipart/form-data">
+
+        <p>Choose a txt file</p>
+        <input type="file" name="file">
+
+        <p>Or enter text manually</p>
+        <textarea name="art" rows="2" cols="70" placeholder="Enter art here"></textarea>
+
+        <div class="button-group">
+            <button type="submit" name="action" value="decode">Decode</button>
+            <button type="submit" name="action" value="encode">Encode</button>
+        </div>
+
+        <button type="submit" name="action" value="reset" class="reset">Reset</button>
+        <button type="submit" formaction="/previous" method="post" name="action" value="previous"
+            class="reset">Previous</button>
+
+    </form>
+
+    <h3>Result:</h3>
+    {{if or .Result .Previous}}
+    <pre>{{.Result}}{{.Previous}}</pre>
+    {{end}}
+
+    <h6>Status: {{.Status}}</h6>
+
+
+
+</body>
+
+</html>

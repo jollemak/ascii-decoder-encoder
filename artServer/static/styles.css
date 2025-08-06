@@ -1,0 +1,115 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Sigmar&display=swap');
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e593df;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgba(87, 19, 175, 0.842);
+    font-size: 25px;
+}
+
+
+input{
+    color: rgba(149, 19, 175, 0.842);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 15px;
+
+}
+
+
+h1 {
+    font-family: Sigmar, cursive;
+    font-size: 350%;
+    color: rgb(88, 28, 167);
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(149, 19, 175, 0.842);
+    width: 80%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+textarea {
+    width: 95%;
+    padding: 20px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+/* Group the encode & decode buttons */
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 50%;
+}
+    	button {
+    	    background-color: rgba(149, 19, 175, 0.842);
+    	    color: rgb(255, 255, 255);
+    	    border: none;
+    	    padding: 10px 20px;
+    	    margin-right: 10px;
+    	    border-radius: 4px;
+    	    cursor: pointer;
+    	    text-align: center;
+    	    display: block;
+    	    width: 35%;
+    	    margin: 10px auto;
+    	}
+
+button:hover {
+    background-color:rgba(87, 19, 175, 0.842);
+}
+/* Reset & Previous buttons go to the next line */
+.reset{
+    width: 20%;
+    display: block;
+    /* Full width to push it below */
+    max-width: 200px;
+    margin-top: 10px;
+    
+}
+
+h3 {
+    margin-top: 20px;
+    font-family:Sigmar, cursive ;
+    color: rgb(104, 3, 90);
+    font-size: 40px;
+}
+
+pre {
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(149, 19, 175, 0.842);
+    width: auto;
+    min-width: 10px;
+    max-width: 100%;
+    overflow-x: auto;
+    text-align: left;
+    white-space: pre-wrap;
+}
+
+
+   
+
+  
